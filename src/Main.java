@@ -10,8 +10,6 @@ public class Main {
         System.out.println("Задание 2");
         defineAppVersion(0, 2022);
         defineAppVersion(1, 2026);
-        defineAppVersion(0, 2014);
-        defineAppVersion(1, 2014);
 
         System.out.println("Задание 3");
         printCardDeliveryDistance(40);
@@ -35,7 +33,7 @@ public class Main {
             default -> "неизвестная OC";
         };
 
-        if (mobileYear != currentYear || mobileYear < 2015) {
+        if (mobileYear != currentYear) {
             System.out.println("Установите облегченную версию приложения для " + mobileOsName + " по ссылке");
         } else {
             System.out.println("Установите обычную версию приложения для " + mobileOsName + " по ссылке");
